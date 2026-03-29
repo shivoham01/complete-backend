@@ -7,7 +7,7 @@ const connectToDB = () =>{
     })
     .catch((err)=>{
         // console.log("Error connecting with Database")
-        console.log(err)
+        console.log(err.message)
         process.exit(1)
     })
 }
