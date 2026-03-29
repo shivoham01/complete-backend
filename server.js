@@ -2,7 +2,7 @@ const dotenv = require('dotenv').config();
 const app = require('./src/app');
 const connectToDB = require('./src/config/db')
 
-const port = 'http://localhost:3000'
+const port = 3000
 connectToDB();
 
 app.get('/', (req, res) => {
